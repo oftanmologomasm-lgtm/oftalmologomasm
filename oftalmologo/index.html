@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="VisiónMed, centro oftalmológico privado con turnos online, especialistas y tecnología avanzada para la salud visual.">
+  <title>VisiónMed | Centro Oftalmológico</title>
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="loader" aria-label="Cargando VisiónMed">
+    <div class="loader-mark">
+      <span></span>
+    </div>
+  </div>
+
+  <header class="site-header" id="inicio">
+    <a class="brand" href="#inicio" aria-label="VisiónMed inicio">
+      <span class="brand-symbol">VM</span>
+      <span>
+        <strong>VisiónMed</strong>
+        <small>Instituto Oftalmológico</small>
+      </span>
+    </a>
+
+    <button id="menuToggle" class="icon-btn menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+    <nav id="nav" class="main-nav" aria-label="Navegación principal">
+      <a class="nav-link" href="#inicio">Inicio</a>
+      <a class="nav-link" href="#especialidades">Especialidades</a>
+      <a class="nav-link" href="#nosotros">Nosotros</a>
+      <a class="nav-link" href="#turnos">Turnos</a>
+      <a class="nav-link" href="#contacto">Contacto</a>
+    </nav>
+
+    <button id="themeToggle" class="icon-btn theme-toggle" type="button" aria-label="Cambiar tema">
+      <span id="iconMoon" aria-hidden="true">☾</span>
+      <span id="iconSun" aria-hidden="true">☼</span>
+    </button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-media" role="img" aria-label="Consultorio oftalmológico moderno"></div>
+      <div class="hero-overlay"></div>
+      <div class="hero-content fade-in">
+        <p class="eyebrow">Centro privado de salud visual</p>
+        <h1>Especialistas en Salud Visual</h1>
+        <p>Diagnóstico preciso, tecnología oftalmológica avanzada y atención médica personalizada para cada etapa de tu vida.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#turnos">Reservar Turno</a>
+          <a class="btn btn-secondary" href="#especialidades">Conocer Especialidades</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="especialidades" class="section">
+      <div class="section-heading fade-in">
+        <p class="eyebrow">Especialidades</p>
+        <h2>Atención integral para tu visión</h2>
+        <p>Unidades clínicas coordinadas para prevención, diagnóstico, tratamiento y seguimiento oftalmológico.</p>
+      </div>
+      <div class="specialty-grid">
+        <article class="specialty-card fade-in">
+          <img src="https://images.unsplash.com/photo-1559757148-5c350d0d3c56?auto=format&fit=crop&w=900&q=80" alt="Control visual profesional">
+          <div>
+            <h3>Control visual</h3>
+            <p>Evaluación completa de agudeza visual, presión ocular y salud general del ojo con equipamiento de precisión.</p>
+          </div>
+        </article>
+        <article class="specialty-card fade-in">
+          <img src="https://images.unsplash.com/photo-1581595220892-b0739db3ba8c?auto=format&fit=crop&w=900&q=80" alt="Equipo de cirugía refractiva">
+          <div>
+            <h3>Cirugía refractiva</h3>
+            <p>Corrección de miopía, hipermetropía y astigmatismo mediante protocolos personalizados y tecnología láser.</p>
+          </div>
+        </article>
+        <article class="specialty-card fade-in">
+          <img src="https://images.unsplash.com/photo-1579684385127-1ef15d508118?auto=format&fit=crop&w=900&q=80" alt="Consulta médica especializada">
+          <div>
+            <h3>Cataratas</h3>
+            <p>Diagnóstico y tratamiento quirúrgico de cataratas con lentes intraoculares de alta calidad y seguimiento cercano.</p>
+          </div>
+        </article>
+        <article class="specialty-card fade-in">
+          <img src="https://images.unsplash.com/photo-1530497610245-94d3c16cda28?auto=format&fit=crop&w=900&q=80" alt="Examen oftalmológico avanzado">
+          <div>
+            <h3>Glaucoma</h3>
+            <p>Control de presión intraocular, campo visual y nervio óptico para detección temprana y tratamiento continuo.</p>
+          </div>
+        </article>
+        <article class="specialty-card fade-in">
+          <img src="https://images.unsplash.com/photo-1631815588090-d4bfec5b1ccb?auto=format&fit=crop&w=900&q=80" alt="Tecnología médica para retina">
+          <div>
+            <h3>Retina</h3>
+            <p>Estudios de fondo de ojo, OCT y seguimiento de patologías retinianas con imágenes de alta resolución.</p>
+          </div>
+        </article>
+        <article class="specialty-card fade-in">
+          <img src="https://images.unsplash.com/photo-1576765607924-b1d7f7b758e9?auto=format&fit=crop&w=900&q=80" alt="Lentes de contacto y optometría">
+          <div>
+            <h3>Lentes de contacto</h3>
+            <p>Adaptación profesional de lentes blandas, tóricas y multifocales con educación de uso seguro.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="nosotros" class="section split-section">
+      <div class="about-copy fade-in">
+        <p class="eyebrow">Institucional</p>
+        <h2>Medicina oftalmológica con criterio humano y tecnología real</h2>
+        <p>VisiónMed combina experiencia clínica, equipamiento de diagnóstico avanzado y procesos de atención pensados para que cada paciente entienda su salud visual con claridad.</p>
+        <p>Nuestro equipo trabaja con protocolos actualizados, seguimiento personalizado y una filosofía médica centrada en prevención, seguridad y resultados sostenibles.</p>
+        <div class="feature-list">
+          <span>Tecnología de diagnóstico por imagen</span>
+          <span>Equipo médico subespecializado</span>
+          <span>Atención personalizada y trazable</span>
+        </div>
+      </div>
+      <div class="stats-panel fade-in">
+        <div>
+          <strong>18k+</strong>
+          <span>Pacientes atendidos</span>
+        </div>
+        <div>
+          <strong>16</strong>
+          <span>Años de experiencia</span>
+        </div>
+        <div>
+          <strong>9</strong>
+          <span>Especialistas</span>
+        </div>
+        <div>
+          <strong>24/7</strong>
+          <span>Portal de turnos</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="turnos" class="section appointments-section">
+      <div class="section-heading fade-in">
+        <p class="eyebrow">Portal de turnos</p>
+        <h2>Reservá tu consulta online</h2>
+        <p>Completá tus datos, elegí fecha y horario disponible. El sistema evita reservas duplicadas automáticamente.</p>
+      </div>
+
+      <div class="appointment-shell fade-in">
+        <aside class="wizard-sidebar">
+          <button class="wizard-step active" data-step="0" type="button"><span>1</span> Paciente</button>
+          <button class="wizard-step" data-step="1" type="button"><span>2</span> Fecha</button>
+          <button class="wizard-step" data-step="2" type="button"><span>3</span> Horario</button>
+          <button class="wizard-step" data-step="3" type="button"><span>4</span> Confirmación</button>
+        </aside>
+
+        <div class="wizard-content">
+          <section id="stepPatient" class="wizard-panel active" data-panel="0">
+            <h3>Datos del paciente</h3>
+            <form id="patientForm" novalidate>
+              <div class="form-grid">
+                <label>Nombre y apellido
+                  <input id="patientName" type="text" autocomplete="name" required minlength="3" placeholder="Ej. Martina López">
+                  <small class="error"></small>
+                </label>
+                <label>Email
+                  <input id="patientEmail" type="email" autocomplete="email" required placeholder="paciente@email.com">
+                  <small class="error"></small>
+                </label>
+                <label>Teléfono
+                  <input id="patientPhone" type="tel" autocomplete="tel" required minlength="7" placeholder="+54 11 5555 5555">
+                  <small class="error"></small>
+                </label>
+                <label>DNI
+                  <input id="patientDni" type="text" inputmode="numeric" required minlength="7" maxlength="10" placeholder="12345678">
+                  <small class="error"></small>
+                </label>
+                <label class="full">Especialidad / motivo
+                  <select id="patientMotivo" required>
+                    <option value="">Seleccionar especialidad</option>
+                    <option>Control visual</option>
+                    <option>Cirugía refractiva</option>
+                    <option>Cataratas</option>
+                    <option>Glaucoma</option>
+                    <option>Retina</option>
+                    <option>Lentes de contacto</option>
+                  </select>
+                  <small class="error"></small>
+                </label>
+              </div>
+              <button class="btn btn-primary" type="submit">Continuar</button>
+            </form>
+          </section>
+
+          <section class="wizard-panel" data-panel="1">
+            <div class="calendar-head">
+              <button id="prevMonth" class="icon-btn" type="button" aria-label="Mes anterior">‹</button>
+              <h3 id="monthYear">Mes</h3>
+              <button id="nextMonth" class="icon-btn" type="button" aria-label="Mes siguiente">›</button>
+            </div>
+            <div class="week-row" aria-hidden="true">
+              <span>Lun</span><span>Mar</span><span>Mié</span><span>Jue</span><span>Vie</span><span>Sáb</span><span>Dom</span>
+            </div>
+            <div id="calGrid" class="calendar-grid" aria-label="Calendario de turnos"></div>
+          </section>
+
+          <section class="wizard-panel" data-panel="2">
+            <h3 id="timePanelTitle">Horarios disponibles</h3>
+            <div class="legend">
+              <span><i class="available"></i>Disponible</span>
+              <span><i class="selected"></i>Seleccionado</span>
+              <span><i class="busy"></i>Ocupado</span>
+            </div>
+            <div id="timeGrid" class="time-grid"></div>
+            <button id="btnConfirmTime" class="btn btn-primary" type="button" disabled>Confirmar horario</button>
+          </section>
+
+          <section class="wizard-panel" data-panel="3">
+            <h3>Resumen de reserva</h3>
+            <div id="confirmSummary" class="summary-card"></div>
+            <button id="btnFinalConfirm" class="btn btn-primary" type="button">Confirmar turno</button>
+          </section>
+
+          <section class="wizard-panel success-panel" data-panel="4">
+            <div class="success-icon">✓</div>
+            <h3>Turno reservado correctamente</h3>
+            <div id="successDetail" class="summary-card"></div>
+            <button id="newAppointment" class="btn btn-secondary" type="button">Reservar otro turno</button>
+          </section>
+        </div>
+      </div>
+    </section>
+
+    <section class="section admin-section">
+      <div class="section-heading fade-in">
+        <p class="eyebrow">Administración</p>
+        <h2>Panel interno</h2>
+        <p>Acceso para gestión de turnos, disponibilidad y estadísticas clínicas.</p>
+      </div>
+
+      <div class="admin-shell fade-in">
+        <form id="adminLogin" class="admin-login">
+          <h3>Ingreso administrativo</h3>
+          <label>Email
+            <input id="adminEmail" type="email" value="admin@consultorio.com" required>
+          </label>
+          <label>Contraseña
+            <input id="adminPassword" type="password" value="admin123" required>
+          </label>
+          <button class="btn btn-primary" type="submit">Ingresar</button>
+          <small id="adminError" class="error"></small>
+        </form>
+
+        <div id="adminDashboard" class="admin-dashboard hidden">
+          <div class="dashboard-top">
+            <h3>Dashboard de turnos</h3>
+            <button id="adminLogout" class="btn btn-ghost" type="button">Cerrar sesión</button>
+          </div>
+          <div class="admin-stats">
+            <article><strong id="statTotal">0</strong><span>Turnos</span></article>
+            <article><strong id="statConfirmed">0</strong><span>Asistencias</span></article>
+            <article><strong id="statPending">0</strong><span>Pendientes</span></article>
+            <article><strong id="statCancelled">0</strong><span>Cancelados</span></article>
+          </div>
+          <div class="admin-tools">
+            <input id="adminSearch" type="search" placeholder="Buscar por paciente, DNI o especialidad">
+            <select id="adminNewTime">
+              <option value="">Agregar horario</option>
+              <option>08:30</option>
+              <option>09:00</option>
+              <option>09:30</option>
+              <option>10:00</option>
+              <option>10:30</option>
+              <option>11:00</option>
+              <option>11:30</option>
+              <option>12:00</option>
+              <option>15:00</option>
+              <option>15:30</option>
+              <option>16:00</option>
+              <option>16:30</option>
+              <option>17:00</option>
+              <option>17:30</option>
+            </select>
+            <button id="addAvailability" class="btn btn-secondary" type="button">Crear disponibilidad</button>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Paciente</th>
+                  <th>DNI</th>
+                  <th>Especialidad</th>
+                  <th>Fecha</th>
+                  <th>Hora</th>
+                  <th>Estado</th>
+                  <th>Acciones</th>
+                </tr>
+              </thead>
+              <tbody id="appointmentsTable"></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contacto" class="section contact-section">
+      <div class="contact-info fade-in">
+        <p class="eyebrow">Contacto</p>
+        <h2>Estamos para ayudarte</h2>
+        <p>Coordiná tu consulta o solicitá información institucional. Nuestro equipo responderá a la brevedad.</p>
+        <div class="contact-cards">
+          <div><strong>Teléfono</strong><span>+54 11 4820 9300</span></div>
+          <div><strong>Email</strong><span>contacto@visionmed.com</span></div>
+          <div><strong>Dirección</strong><span>Av. Santa Fe 2450, CABA</span></div>
+          <div><strong>Horarios</strong><span>Lun a Vie 8:30 a 18:00</span></div>
+        </div>
+      </div>
+
+      <form id="contactForm" class="contact-form fade-in">
+        <h3>Enviar consulta</h3>
+        <label>Nombre
+          <input type="text" required placeholder="Tu nombre">
+        </label>
+        <label>Email
+          <input type="email" required placeholder="tu@email.com">
+        </label>
+        <label>Mensaje
+          <textarea required rows="5" placeholder="Contanos cómo podemos ayudarte"></textarea>
+        </label>
+        <button class="btn btn-primary" type="submit">Enviar mensaje</button>
+        <p id="contactFeedback" class="form-feedback" role="status"></p>
+      </form>
+
+      <div class="map-frame fade-in">
+        <iframe title="Ubicación VisiónMed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Av.%20Santa%20Fe%202450%20Buenos%20Aires&output=embed"></iframe>
+      </div>
+    </section>
+  </main>
+
+  <a class="whatsapp-float" href="https://wa.me/541148209300" target="_blank" rel="noopener" aria-label="Contactar por WhatsApp">WA</a>
+
+  <footer class="site-footer">
+    <div>
+      <strong>VisiónMed</strong>
+      <p>Centro oftalmológico privado especializado en diagnóstico, prevención y tratamiento integral de la salud visual.</p>
+    </div>
+    <div>
+      <strong>Links rápidos</strong>
+      <a href="#especialidades">Especialidades</a>
+      <a href="#turnos">Reservar turno</a>
+      <a href="#contacto">Contacto</a>
+    </div>
+    <div>
+      <strong>Horarios</strong>
+      <p>Lunes a viernes<br>8:30 a 18:00</p>
+    </div>
+    <div>
+      <strong>Redes</strong>
+      <p>LinkedIn · Instagram · Facebook</p>
+    </div>
+    <span class="copyright">© 2026 VisiónMed. Todos los derechos reservados.</span>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
